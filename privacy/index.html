@@ -57,13 +57,12 @@
     <h2>Qué datos guardamos y para qué</h2>
     <table>
       <tr><th>Dato</th><th>Para qué</th></tr>
-      <tr><td>Número de teléfono</td><td>Para iniciar sesión (te mandamos un código por WhatsApp o mensaje de texto), para el mensaje de texto de respaldo si una alarma no se contesta, y para que tu comunidad pueda llamarte.</td></tr>
+      <tr><td>Número de teléfono</td><td>Para iniciar sesión (te mandamos un código por WhatsApp a ese número) y para que tu comunidad pueda llamarte.</td></tr>
       <tr><td>Nombre, habilidades (por ejemplo primeros auxilios) y si estás de turno</td><td>Para que tu comunidad sepa quién eres y a quién llamar en una emergencia.</td></tr>
       <tr><td>Comunidades a las que perteneces y tu función</td><td>Para saber a quién enviar cada alerta y quién puede hacer qué.</td></tr>
       <tr><td>Emergencias que envías, tus respuestas a las alarmas, mensajes, fotos, notas de voz y mensajes de Radio</td><td>Para coordinar la respuesta. Los ven los miembros de la comunidad que corresponda.</td></tr>
       <tr><td>Ubicación</td><td>Solo cuando tú eliges compartir un punto en el mapa o enviar una alerta con ubicación. La app no te rastrea en segundo plano.</td></tr>
       <tr><td>Identificador para notificaciones y tipo de teléfono</td><td>Para que la alarma suene en tu teléfono.</td></tr>
-      <tr><td>Mensajes de texto que envías al número de SOS</td><td>Para crear la alerta cuando no tienes datos.</td></tr>
       <tr><td>Registros de envío de alertas e historial de la comunidad</td><td>Para saber si una alarma llegó y quién aprobó o cambió a quién.</td></tr>
     </table>
     <p>La app pide permiso para el micrófono (notas de voz y Radio, solo mientras grabas), la cámara y las fotos (solo cuando compartes una foto) y la ubicación (solo cuando la compartes). Puedes quitar estos permisos en los ajustes del teléfono.</p>
@@ -74,7 +73,6 @@
     <ul>
       <li><strong>Supabase</strong>: base de datos, inicio de sesión y archivos (servidores en Estados Unidos).</li>
       <li><strong>Expo</strong>, <strong>Apple</strong> y <strong>Google (Firebase)</strong>: entregan las notificaciones a tu teléfono.</li>
-      <li><strong>Twilio</strong>: envía los mensajes de texto de respaldo y los códigos por mensaje de texto, y recibe los mensajes al número de SOS.</li>
       <li><strong>Meta (WhatsApp)</strong>: envía los códigos para iniciar sesión.</li>
       <li><strong>Google Maps</strong> (Android) y <strong>Apple Maps</strong> (iPhone): muestran el mapa cuando compartes una ubicación.</li>
     </ul>
@@ -120,13 +118,12 @@
     <h2>What we keep and why</h2>
     <table>
       <tr><th>Information</th><th>Why</th></tr>
-      <tr><td>Phone number</td><td>To sign you in (we send a code by WhatsApp or text message), for the backup text if an alarm isn't answered, and so your community can call you.</td></tr>
+      <tr><td>Phone number</td><td>To sign you in (we send a code by WhatsApp to that number) and so your community can call you.</td></tr>
       <tr><td>Name, skills (for example first aid) and whether you're on duty</td><td>So your community knows who you are and who to call in an emergency.</td></tr>
       <tr><td>Communities you belong to and your role</td><td>To know who gets each alert and who can do what.</td></tr>
       <tr><td>Emergencies you send, your answers to alarms, messages, photos, voice notes and Radio clips</td><td>To coordinate the response. Members of the community involved can see them.</td></tr>
       <tr><td>Location</td><td>Only when you choose to share a pin on the map or send an alert with a location. The app doesn't track you in the background.</td></tr>
       <tr><td>Notification ID and phone type</td><td>So the alarm rings on your phone.</td></tr>
-      <tr><td>Texts you send to the SOS number</td><td>To raise the alert when you have no data.</td></tr>
       <tr><td>Alert delivery logs and community history</td><td>To know whether an alarm arrived, and who approved or changed whom.</td></tr>
     </table>
     <p>The app asks for the microphone (voice notes and Radio, only while you record), the camera and photos (only when you share a photo), and location (only when you share it). You can turn these off in your phone's settings.</p>
@@ -137,7 +134,6 @@
     <ul>
       <li><strong>Supabase</strong>: database, sign-in and files (servers in the United States).</li>
       <li><strong>Expo</strong>, <strong>Apple</strong> and <strong>Google (Firebase)</strong>: deliver notifications to your phone.</li>
-      <li><strong>Twilio</strong>: sends backup texts and text-message codes, and receives texts to the SOS number.</li>
       <li><strong>Meta (WhatsApp)</strong>: sends sign-in codes.</li>
       <li><strong>Google Maps</strong> (Android) and <strong>Apple Maps</strong> (iPhone): show the map when you share a location.</li>
     </ul>
